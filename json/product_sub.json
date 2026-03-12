@@ -1,0 +1,69 @@
+
+
+[
+  {
+    "id": 1,
+    "name": "인테리어 원목 선반 / 커스텀 모듈 협탁",
+    "price": "128,000",
+    "image": "img/01_new/1.jpg",
+    "detailImages": ["img/sub_detail/top1_02.jpg", "img/sub_detail/top1_05.jpg"],
+    "specs": { "크기": "W600 x D400 x H450mm", "소재": "오크 원목, 스틸", "배송": "일반택배" }
+  },
+  {
+    "id": 2,
+    "name": "모던 화이트 화장대 / 2단 선반 수납장",
+    "price": "245,000",
+    "image": "img/01_new/2.jpg",
+    "detailImages": ["img/sub_detail/top1_02.jpg", "img/sub_detail/top1_05.jpg"],
+    "specs": { "크기": "W600 x D400 x H800mm", "소재": "MDF, 하이그로시", "배송": "화물배송" }
+  },
+  {
+    "id": 3,
+    "name": "미니멀 사이드 테이블 / 1200 2단 수납장",
+    "price": "59,000",
+    "image": "img/01_new/3.jpg",
+    "detailImages": ["img/sub_detail/top1_02.jpg", "img/sub_detail/top1_05.jpg"],
+    "specs": { "크기": "W1200 x D400 x H450mm", "소재": "강화유리, 스테인리스", "배송": "일반택배" }
+  },
+  {
+    "id": 4,
+    "name": "북유럽풍 3단 서랍장 / 4단 집중 수납장",
+    "price": "189,000",
+    "image": "img/01_new/4.jpg",
+    "detailImages": ["img/sub_detail/top1_02.jpg", "img/sub_detail/top1_05.jpg"],
+    "specs": { "크기": "W1200 x D400 x H1200mm", "소재": "소나무 원목", "배송": "화물배송" }
+  },
+  {
+    "id": 5,
+    "name": "패브릭 모듈 소파 / 1800 높은 거실장",
+    "price": "890,000",
+    "image": "img/01_new/5.jpg",
+    "detailImages": ["img/sub_detail/top1_02.jpg", "img/sub_detail/top1_05.jpg"],
+    "specs": { "크기": "W1800 x D400 x H600mm", "소재": "아쿠아텍스 패브릭", "배송": "방문설치" }
+  },
+  {
+    "id": 6,
+    "name": "철제 데스크 라이트 / 로아 모듈 거실장",
+    "price": "42,000",
+    "image": "img/01_new/6.jpg",
+    "detailImages": ["img/sub_detail/top1_02.jpg", "img/sub_detail/top1_05.jpg"],
+    "specs": { "소재": "스틸, LED", "전압": "220V", "배송": "일반택배" }
+  },
+  {
+    "id": 7,
+    "name": "원목 침대 프레임 / 모듈 선반 장식장",
+    "price": "560,000",
+    "image": "img/01_new/7.jpg",
+    "detailImages": ["img/sub_detail/top1_02.jpg", "img/sub_detail/top1_05.jpg"],
+    "specs": { "크기": "SS/Q/K 공용", "소재": "고무나무 원목", "배송": "방문설치" }
+  },
+  {
+    "id": 8,
+    "name": "와이드 거실장 / 로아 모듈 콘솔",
+    "price": "310,000",
+    "image": "img/01_new/8.jpg",
+    "detailImages": ["img/sub_detail/top1_02.jpg", "img/sub_detail/top1_05.jpg"],
+    "specs": { "크기": "W750 x D400 x H1000mm", "소재": "LPM, 스틸", "배송": "화물배송" }
+  }
+]
+

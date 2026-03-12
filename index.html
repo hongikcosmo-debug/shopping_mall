@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture Mall - Market B Style</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/sub.css">    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+   <header>
+        <div class="top-bar">
+            <div class="inner-container">
+                <ul id="util-menu"></ul>
+                <div class="main-logo">
+                    <a href="index.html"><img src="img/logo.png" alt="Logo" onerror="this.outerHTML='<strong>🌳 나무뜰</strong>'"></a>
+                </div>
+                <div class="icon-group">
+                    <a href="#"><i class="fa-solid fa-cart-shopping"></i><span class="count">0</span></a>
+                    <a href="#"><i class="fa-regular fa-user"></i></a>
+                    <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+                </div>
+            </div>
+        </div>
+        <nav class="gnb-area">
+            <div class="inner-container">
+                <div class="menu-trigger">
+                    <span></span><span></span><span></span>
+                </div>
+                <ul id="navigation-menu"></ul>
+            </div>
+        </nav>
+
+      
+    </header>
+
+    <!-- =====================
+        메인 배너 슬라이더
+    ===================== -->
+    <section class="slider-container">
+        <div class="slider" id="main-slider">
+            </div>
+        
+        <button class="slide-nav-btn prev" id="prev-btn" aria-label="이전 슬라이드">❮</button>
+        <button class="slide-nav-btn next" id="next-btn" aria-label="다음 슬라이드">❯</button>
+        
+        <div class="slider-dots" id="slider-dots"></div>
+    </section>
+       
+    <section class="category-section" id="category-list">
+        </section>
+
+    <!-- =====================
+        상품 목록 Weekly best
+    ===================== -->
+    <section class="content-section">
+        <h2 class="section-title">WEEKLY BEST</h2>
+        <div class="product-grid" id="product-list"></div>
+    </section>
+
+    <!-- =====================
+        상품 목록 수납장
+    ===================== -->
+    <section class="bedroom-intro" id="bedroom-intro-section">
+    </section>
+
+    <section class="bedroom-products">
+        <div class="inner-container">
+            <div class="product-layout" id="bedroom-grid">
+                </div>
+        </div>
+    </section>
+
+
+
+    <footer id="footer">
+        <div class="inner-container">
+            <div id="footer-top-content">
+                </div>
+            <div id="footer-bottom-content">
+                </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

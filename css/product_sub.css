@@ -1,0 +1,135 @@
+/* 기본 폰트 및 리셋 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&display=swap');
+
+
+
+/* 기본 리셋 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Pretendard', sans-serif; color: #333; line-height: 1.6; }
+ul { list-style: none; }
+.container { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
+
+/* Header & Top Bar */
+.top-bar { padding: 15px 0; border-bottom: 1px solid #eee; font-size: 13px; }
+.logo { font-size: 24px; font-weight: bold; position: absolute; left: 50%; transform: translateX(-50%); }
+.user-menu, .icon-menu { display: flex; gap: 20px; cursor: pointer; }
+
+/* Navigation */
+.main-nav { padding: 15px 0; border-bottom: 1px solid #eee; }
+#nav-list { display: flex; gap: 25px; font-size: 14px; font-weight: 600; }
+#nav-list li { cursor: pointer; }
+.hamburger { font-size: 20px; cursor: pointer; }
+.personal-plan { color: #888; font-size: 14px; cursor: pointer; }
+
+
+
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Noto Sans KR', sans-serif; color: #333; line-height: 1.6; }
+
+.sub-header { text-align: center; padding: 60px 0; border-bottom: 1px solid #f2f2f2; }
+.sub-header h1 { font-size: 22px; letter-spacing: 5px; cursor: pointer; font-weight: 700; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 80px 20px; }
+
+/* 상단 영역: 이미지와 정보 */
+.detail-main-wrapper { 
+    display: flex; 
+    gap: 100px; 
+    align-items: flex-start;
+    margin-bottom: 150px;
+}
+
+.detail-visual-box { flex: 1.5; }
+.detail-visual-box img { width: 100%; display: block; object-fit: cover; }
+
+.detail-info-sticky { 
+    flex: 1; 
+    position: sticky; 
+    top: 50px; 
+}
+
+.detail-info-sticky h2 { font-size: 32px; margin-bottom: 10px; font-weight: 500; }
+.detail-info-sticky .price { 
+    font-size: 22px; 
+    font-weight: 700; 
+    margin-bottom: 40px; 
+    padding-bottom: 20px; 
+    border-bottom: 1px solid #eee; 
+}
+
+.option-group { margin-bottom: 30px; }
+.option-group label { display: block; font-size: 12px; color: #999; margin-bottom: 10px; letter-spacing: 1px; }
+.option-group select { 
+    width: 100%; 
+    padding: 15px; 
+    border: 1px solid #ddd; 
+    outline: none; 
+    font-size: 14px;
+}
+
+.action-btns { display: flex; gap: 10px; margin-top: 40px; }
+.btn { 
+    flex: 1; 
+    padding: 20px; 
+    font-size: 14px; 
+    font-weight: 700; 
+    cursor: pointer; 
+    border: 1px solid #000; 
+    transition: all 0.3s;
+    text-align: center;
+}
+.btn-cart { background: #fff; color: #000; }
+.btn-buy { background: #000; color: #fff; }
+.btn:hover { opacity: 0.7; }
+
+/* 하단 상세 영역 */
+.detail-content-area { 
+    border-top: 1px solid #eee; 
+    padding-top: 100px; 
+    text-align: center; 
+}
+
+.section-title { 
+    font-size: 24px; 
+    letter-spacing: 8px; 
+    margin-bottom: 60px; 
+    font-weight: 500;
+}
+
+.detail-images img { 
+    width: 100%; 
+    max-width: 1000px; 
+    margin: 0 auto 30px; 
+    display: block; 
+}
+
+/* 스펙 테이블 */
+.spec-container { margin-top: 150px; }
+.spec-table { 
+    width: 100%; 
+    max-width: 1000px; 
+    margin: 0 auto; 
+    border-collapse: collapse; 
+    border-top: 2px solid #333;
+}
+.spec-table th { 
+    background: #f9f9f9; 
+    width: 25%; 
+    padding: 20px; 
+    border-bottom: 1px solid #eee; 
+    text-align: left; 
+    font-size: 14px;
+}
+.spec-table td { 
+    padding: 20px; 
+    border-bottom: 1px solid #eee; 
+    font-size: 14px; 
+    color: #666;
+}
+
+/* 반응형 */
+@media (max-width: 1024px) {
+    .detail-main-wrapper { flex-direction: column; gap: 40px; }
+    .detail-info-sticky { position: static; width: 100%; }
+}

@@ -1,0 +1,104 @@
+
+
+{
+
+  "topLinks": [
+    { "name": "로그인", "url": "#" },
+    { "name": "회원가입", "url": "#" },
+    { "name": "커뮤니티", "url": "#" }
+  ],
+  "gnbItems": [
+    { "name": "신상품", "url": "#", "emoji": "✨" },
+    { "name": "주방가구", "url": "#" },
+    { "name": "거실가구", "url": "#" },
+    { "name": "침실가구", "url": "#" },
+    { "name": "수납가구", "url": "#" },
+    { "name": "아동가구", "url": "#", "emoji": "🧸" },
+    { "name": "회전책장", "url": "#" },
+    { "name": "서재/학생가구", "url": "#" },
+    { "name": "모듈가구", "url": "#", "hasDot": true },
+    { "name": "개인결제", "url": "#", "styleClass": "gray-text" }
+  ],
+
+  "banners": [
+    { "id": 1, "image": "img/banner.jpg", "title": "Flex Your Style", "desc": "" },
+    { "id": 2, "image": "img/banner2.jpg", "title": "Modern Living", "desc": "" },
+    { "id": 3, "image": "img/banner3.jpg", "title": "Cozy Bedroom", "desc": "" },
+    { "id": 4, "image": "img/banner4.jpg", "title": "Office Essentials", "desc": "" },
+    { "id": 5, "image": "img/banner5.jpg", "title": "Dining Room", "desc": "" }
+
+
+  ],
+  "categories": [
+    { "name": "테이블", "icon": "img/img_category/table.png" },
+    { "name": "홈바", "icon": "img/img_category/homebar.png" },
+    { "name": "소파", "icon": "img/img_category/sofa.png" },
+    { "name": "콘솔", "icon": "img/img_category/console.png" },
+    { "name": "침대", "icon": "img/img_category/bed.png" },
+    { "name": "수납장", "icon": "img/img_category/closet.png" },
+    { "name": "서랍장", "icon": "img/img_category/drawer.png" },
+    { "name": "스토리지", "icon": "img/img_category/storage.png" }
+  ],
+  "products": [
+    { "id": 1, "name": "인테리어 원목 선반", "price": "128,000", "image": "img/01_new/1.jpg", "tag": "NEW" },
+    { "id": 2, "name": "모던 화이트 화장대", "price": "245,000", "image": "img/01_new/2.jpg", "tag": "BEST" },
+    { "id": 3, "name": "미니멀 사이드 테이블", "price": "59,000", "image": "img/01_new/3.jpg", "tag": "" },
+    { "id": 4, "name": "북유럽풍 3단 서랍장", "price": "189,000", "image": "img/01_new/4.jpg", "tag": "HOT" },
+    { "id": 5, "name": "패브릭 모듈 소파", "price": "890,000", "image": "img/01_new/5.jpg", "tag": "" },
+    { "id": 6, "name": "철제 데스크 라이트", "price": "42,000", "image": "img/01_new/6.jpg", "tag": "NEW" },
+    { "id": 7, "name": "원목 침대 프레임", "price": "560,000", "image": "img/01_new/7.jpg", "tag": "BEST" },
+    { "id": 8, "name": "와이드 거실장", "price": "310,000", "image": "img/01_new/8.jpg", "tag": "" }
+  ],
+
+  "bedroomSection": {
+    "title": "맟춤형 수납솔루션",
+    "subtitle": "모듈가구 시리즈",
+    "mainBanner": {
+      "engTitle": "Midcentury Design",
+      "korTitle": "어떤 공간에도 자연스럽게\n감성도, 실용성도 놓치지 않은\n모듈가구 시리즈",
+      "description": "집 안 어디서든 자유롭게 변하는 유연한 가구\n사용자의 라이프스타일에 따라 조합하고, 바꾸고\n따듯한 감성과 실용성까지 모두 담아낸\n공간을 디자인하는 나무뜰의 모듈 가구를 만나보세요.",
+      "bgImage": "img/02_drawer/banner.jpg"
+    },
+    "items": [
+      { "id": 1, "name": "나무뜰x던에드워드 팔레트 컬러 커스텀 모듈 미드센츄리 600 서랍 선반 협탁 RAC523C", "price": 1130000, "salePrice": 319000, "discount": 72, "img": "img/02_drawer/1.jpg" },
+      { "id": 2, "name": "나무뜰x던에드워드 팔레트 컬러 커스텀 모듈 미드센츄리 600 2단 선반 서랍 수납장 RAC525C", "price": 1250000, "salePrice": 349000, "discount": 72, "img": "img/02_drawer/2.jpg" },
+      { "id": 3, "name": "나무뜰x던에드워드 팔레트 컬러 커스텀 모듈 미드센츄리 1200 2단 선반 서랍 수납장 RAC527C", "price": 620000, "salePrice": 189000, "discount": 70, "img": "img/02_drawer/3.jpg" },
+      { "id": 4, "name": "나무뜰x던에드워드 팔레트 컬러 커스텀 모듈 미드센츄리 1200 4단 서랍 수납장 RAC528C", "price": 950000, "salePrice": 329000, "discount": 65, "img": "img/02_drawer/4.jpg" },
+      { "id": 5, "name": "나무뜰x던에드워드 팔레트 컬러 커스텀 모듈 미드센츄리 1800 선반 서랍 높은 거실장 RAC530C", "price": 1020000, "salePrice": 359000, "discount": 65, "img": "img/02_drawer/5.jpg" },
+      { "id": 6, "name": "로아 AP1200 모듈높은 거실장 서랍장 PKF104C", "price": 1390000, "salePrice": 489000, "discount": 65, "img": "img/02_drawer/6.jpg" },
+      { "id": 7, "name": "로아 AP1000 모듈 선반수납 협탁 장식장 PKF117C", "price": 1390000, "salePrice": 539000, "discount": 61, "img": "img/02_drawer/7.jpg" },
+      { "id": 8, "name": "로아 AP750 모듈 콘솔 수납장 PKF158C", "price": 1520000, "salePrice": 549000, "discount": 64, "img": "img/02_drawer/8.jpg" }
+    ]
+  },
+  
+  "footerData": {
+      "company": "NAMUDDL",
+      "info": {
+        "name": "(주)나무뜰",
+        "owner": "공종",
+        "tel": "02-365-1561",
+        "address": "11160 경기도 포천시 원동교1길 11-35 (동교동)",
+        "bizNumber": "104-86-01514",
+        "mailOrderNumber": "제 2022-경기포천-0596 호",
+        "privacyOfficer": "02-356-1561",
+        "email": "namuddl@naver.com"
+      },
+      "customerCenter": {
+        "title": "고객센터",
+        "number": "02-365-1561",
+        "hours": [
+          "평일 오전 10:30 ~ 오후 4:30",
+          "점심 오후 12:00 ~ 오후 1:00",
+          "공휴일 휴무"
+        ]
+      },
+      "serviceLinks": [
+        { "name": "회사소개", "url": "#" },
+        { "name": "이용약관", "url": "#" },
+        { "name": "개인정보처리방침", "url": "#", "bold": true },
+        { "name": "이용안내", "url": "#" }
+      ],
+      "copyright": "Copyright © NAMUDDL All rights reserved. Designed by dfloor"
+    }
+      
+}

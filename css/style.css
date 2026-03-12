@@ -1,0 +1,369 @@
+/* 기본 리셋 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Pretendard', sans-serif; color: #333; line-height: 1.6; }
+ul { list-style: none; }
+.container { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
+/* 여기부터 추가 */
+a { text-decoration: none; color: #333; }
+.inner-container { 
+    max-width: 1200px; margin: 0 auto; display: flex; 
+    align-items: center; padding: 0 20px; position: relative;
+}
+
+/* 상단 영역 */
+.top-bar { padding: 20px 0; border-bottom: 1px solid #eee; }
+#util-menu { display: flex; gap: 12px; font-size: 12px; width: 30%; }
+.main-logo { width: 40%; text-align: center; font-size: 24px; }
+.icon-group { width: 30%; display: flex; justify-content: flex-end; gap: 15px; font-size: 18px; }
+
+/* 네비게이션 영역 */
+/* 네비게이션 영역 */
+.gnb-area { 
+    border-bottom: 1px solid #ddd; 
+    height: 50px; 
+    width: 100%;
+}
+
+/* inner-container 설정을 통해 중앙 정렬 및 간격 조정 */
+.gnb-area .inner-container {
+    max-width: 1200px;      /* 전체 사이트 폭에 맞춤 */
+    margin: 0 auto;         /* 화면 중앙 배치 */
+    height: 100%;
+    display: flex; 
+    align-items: center;    /* 상하 중앙 정렬 */
+    justify-content: center; /* 메뉴 전체를 좌우 중앙으로 배치 */
+}
+
+/* 햄버거 버튼과 메뉴 사이의 간격 포함 전체 정렬 */
+.menu-trigger { 
+    cursor: pointer; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: 40px;      /* 햄버거 버튼과 첫 메뉴 사이 간격 */
+}
+
+.menu-trigger span { 
+    display: block; 
+    width: 20px; 
+    height: 2px; 
+    background: #000; 
+    margin: 2px 0; 
+}
+
+/* 네비게이션 메뉴 리스트 */
+#navigation-menu { 
+    display: flex; 
+    /* 핵심: gap 값을 조절하여 모든 메뉴 사이 간격을 동일하게 설정 */
+    gap: 45px;               
+    font-size: 14px; 
+    font-weight: bold; 
+    align-items: center;
+    list-style: none;
+}
+
+#navigation-menu li { 
+    position: relative; 
+    white-space: nowrap;    /* 글자가 줄바꿈되지 않도록 고정 */
+}
+
+/* 데이터 조건별 스타일 미세 조정 */
+.dot::after {
+    content: ''; 
+    position: absolute; 
+    top: -2px; 
+    right: -8px; /* 점 위치 살짝 조정 */
+    width: 4px; 
+    height: 4px; 
+    background: #ff4d4d; 
+    border-radius: 50%;
+}
+
+
+/* 슬라이더 네비게이션 버튼 */
+.slide-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    border: none;
+    padding: 20px 15px;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 10;
+    transition: background 0.3s ease;
+}
+
+.slide-nav-btn:hover {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.prev { left: 0; border-radius: 0 5px 5px 0; }
+.next { right: 0; border-radius: 5px 0 0 5px; }
+
+/* 슬라이더 컨테이너에 relative 필수 */
+.slider-container {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+/* Slider */
+.slider-container {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    position: relative;
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    height: 100%;
+}
+
+.slide {
+    min-width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+    position: relative;
+}
+
+.slide::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.2);
+}
+
+.slide-content {
+    position: relative;
+    z-index: 2;
+}
+
+.slide h2 { font-size: 48px; margin-bottom: 10px; }
+
+/* Categories */
+.category-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.cat-item {
+    text-align: center;
+    cursor: pointer;
+}
+
+.cat-item img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #f9f9f9;
+    padding: 10px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.cat-item:hover img { background: #eee; }
+
+/* Product Grid */
+.content-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+
+/* css/style.css */
+.product-item {
+    display: block;      /* 영역을 꽉 채워 클릭하기 쉽게 함 */
+    text-decoration: none; /* 밑줄 제거 */
+    color: inherit;      /* 글자 색상 유지 */
+    cursor: pointer;
+}
+.product-card {
+    position: relative;
+    cursor: pointer;
+}
+
+.product-img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: #f4f4f4;
+    overflow: hidden;
+    margin-bottom: 15px;
+}    
+/*여기추가*/
+.product-item:hover .img-box img {
+    transform: scale(1.05); /* 마우스 올렸을 때 확대 효과 유지 */
+}
+/*여기까지*/
+.product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.product-card:hover img { transform: scale(1.05); }
+
+.tag {
+    position: absolute;
+    top: 10px; left: 10px;
+    background: #333;
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 8px;
+}
+
+.p-name { font-size: 15px; margin-bottom: 5px; }
+.p-price { font-weight: bold; font-size: 16px; }
+
+/*침구류*/
+/* 섹션 공통 */
+.inner-container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+/* 침실 인트로 상단 */
+.bedroom-intro { text-align: center; padding: 30px 0; background: #fff; }
+.bedroom-intro .section-head h2 { font-size: 24px; margin-bottom: 10px; }
+.bedroom-intro .section-head p { color: #888; font-size: 14px; margin-bottom: 40px; }
+
+/*여기부터*/
+/*여기까지*/
+
+
+/* 홍보 배너 스타일 */
+.promo-banner {
+    background: #f9f9f9; display: flex; align-items: center; 
+    justify-content: space-between; padding: 80px 100px; position: relative;
+    overflow: hidden; border-radius: 10px; margin-bottom: 50px;
+}
+.promo-text { text-align: left; z-index: 2; flex: 1; }
+.promo-text .eng { color: #aaa; font-size: 18px; margin-bottom: 15px; display: block; }
+.promo-text h3 { font-size: 32px; line-height: 1.4; margin-bottom: 25px; white-space: pre-line; }
+.promo-text .desc { color: #777; line-height: 1.6; font-size: 15px; white-space: pre-line; margin-bottom: 30px; }
+.promo-text .more-btn { border: 1px solid #333; padding: 10px 30px; display: inline-block; cursor: pointer; }
+
+.promo-image { flex: 1; text-align: right; }
+.promo-image img { max-width: 100%; border-radius: 50% 50% 0 50%; /* 이미지의 곡선 느낌 재현 */ }
+
+/* 상품 그리드 */
+.product-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px 20px;
+    padding-bottom: 80px;
+}
+.product-card { cursor: pointer; }
+.product-card .img-box { overflow: hidden; border-radius: 8px; background: #f4f4f4; margin-bottom: 15px; }
+.product-card .img-box img { width: 100%; transition: transform 0.3s; display: block; }
+.product-card:hover .img-box img { transform: scale(1.05); }
+
+.product-info .p-name { font-size: 14px; color: #333; line-height: 1.4; margin-bottom: 10px; height: 40px; overflow: hidden; }
+.product-info .p-price-wrap { display: flex; align-items: center; gap: 8px; }
+.product-info .p-discount { color: #ff4d4d; font-weight: bold; font-size: 16px; }
+.product-info .p-sale { font-weight: bold; font-size: 16px; }
+.product-info .p-origin { color: #bbb; text-decoration: line-through; font-size: 13px; }
+
+
+/* --- Footer Style --- */
+footer {
+    padding: 60px 0;
+    border-top: 1px solid #eee;
+    color: #888;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+#footer-top-content {
+    display: flex;
+    /* justify-content: space-between; 대신 아래 설정을 사용해보세요 */
+    justify-content: flex-start; /* 왼쪽부터 정렬 */
+    gap: 150px; /* 각 칸 사이의 간격을 원하는 만큼 픽셀(px)로 직접 조절 */
+    margin-bottom: 50px;
+}
+
+/* 왼쪽 회사 정보 */
+.f-company-info h2 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 20px;
+}
+.f-info-list span { margin-right: 15px; }
+
+/* 중앙 고객센터 */
+.f-customer-center {
+    flex: 1; /* 남은 공간을 유연하게 차지하게 함 */
+    min-width: 300px; /* 한 줄이 다 나올 수 있도록 충분한 최소 너비 설정 */
+    white-space: nowrap; /* 텍스트가 영역을 벗어나도 아래로 떨어지지 않게 함 */
+}
+.f-customer-center h3, .f-service-info h3 {
+    font-size: 14px;
+    font-weight: 700;
+    justify-content: space-between;
+    color: #333;
+    margin-bottom: 20px;
+}
+.f-customer-center .tel-num {
+    font-size: 22px;
+    font-weight: 800;
+    color: #333;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* 소셜 아이콘 */
+.sns-icons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.sns-icons img { width: 24px; height: 24px; }
+
+/* 오른쪽 서비스 정보 */
+.f-service-info ul { list-style: none; }
+.f-service-info ul li a {
+    text-decoration: none;
+    color: #888;
+}
+.f-service-info ul li .bold { font-weight: 700; color: #555; }
+
+/* 하단 카피라이트 및 로고 */
+#footer-bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f5f5f5;
+    padding-top: 30px;
+}
+
+.bottom-logos img {
+    height: 25px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
